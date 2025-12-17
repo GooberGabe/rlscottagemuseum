@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RLS Cottage Palette</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #0f1a17;
+        --ink-soft: #1f2b28;
+        --bone: #f8f3ea;
+        --accent: #b45f1d;
+        --accent-soft: #f0c99d;
+        --sage: #73877b;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Space Grotesk", sans-serif;
+        background: radial-gradient(circle at top, rgba(17, 30, 25, 0.8), rgba(5, 8, 7, 0.95));
+        color: var(--bone);
+        min-height: 100vh;
+        padding: 48px min(8vw, 80px) 80px;
+      }
+
+      header h1 {
+        font-family: "Fraunces", serif;
+        font-size: clamp(2rem, 4vw, 3rem);
+        margin: 0 0 10px;
+      }
+
+      header p {
+        margin: 0 0 32px;
+        max-width: 640px;
+        color: rgba(248, 243, 234, 0.8);
+      }
+
+      section {
+        margin-top: 48px;
+      }
+
+      h2 {
+        font-family: "Fraunces", serif;
+        font-size: 1.4rem;
+        margin-bottom: 18px;
+      }
+
+      .swatches {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 20px;
+      }
+
+      .swatch {
+        border-radius: 16px;
+        padding: 20px;
+        min-height: 150px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+      }
+
+      .swatch code {
+        font-family: "Space Grotesk", monospace;
+        letter-spacing: 0.1em;
+        font-size: 0.85rem;
+      }
+
+      .type-stack {
+        display: grid;
+        gap: 18px;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      }
+
+      .type-card {
+        border-radius: 16px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 20px;
+      }
+
+      .type-card span {
+        display: block;
+        font-size: 0.85rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        margin-bottom: 8px;
+        color: rgba(248, 243, 234, 0.7);
+      }
+
+      .font-note {
+        margin: 0 0 10px;
+        font-size: 0.85rem;
+        color: rgba(248, 243, 234, 0.75);
+      }
+
+      .patterns {
+        display: grid;
+        gap: 16px;
+      }
+
+      .pattern {
+        border-radius: 16px;
+        padding: 18px 20px;
+        border: 1px dashed rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.02);
+      }
+
+      .pattern strong {
+        display: block;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 4px;
+        font-size: 0.8rem;
+        color: rgba(248, 243, 234, 0.75);
+      }
+
+      @media (max-width: 600px) {
+        body {
+          padding: 32px 20px 60px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Homepage Palette</h1>
+      <p>A quick reference for the hues, typography, and UI accents used in the prototype homepage.</p>
+    </header>
+
+    <section>
+      <h2>Core Colors</h2>
+      <div class="swatches">
+        <div class="swatch" style="background: var(--ink); color: var(--bone);">
+          <strong>Ink</strong>
+          <code>#0F1A17</code>
+        </div>
+        <div class="swatch" style="background: var(--ink-soft); color: var(--bone);">
+          <strong>Ink Soft</strong>
+          <code>#1F2B28</code>
+        </div>
+        <div class="swatch" style="background: var(--bone); color: #1b1b19;">
+          <strong>Bone</strong>
+          <code>#F8F3EA</code>
+        </div>
+        <div class="swatch" style="background: var(--accent); color: var(--bone);">
+          <strong>Adirondack Copper</strong>
+          <code>#B45F1D</code>
+        </div>
+        <div class="swatch" style="background: var(--accent-soft); color: #1b1b19;">
+          <strong>Sunlit Birch</strong>
+          <code>#F0C99D</code>
+        </div>
+        <div class="swatch" style="background: var(--sage); color: var(--bone);">
+          <strong>Greenstone</strong>
+          <code>#73877B</code>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Type & Buttons</h2>
+      <div class="type-stack">
+        <div class="type-card" style="font-family: 'Fraunces', serif;">
+          <span>Display</span>
+          <p class="font-note">Font: Fraunces (serif)</p>
+          Discover the cottage where the author dreamed, wrote, and recovered.
+        </div>
+        <div class="type-card" style="font-family: 'Space Grotesk', sans-serif;">
+          <span>Body</span>
+          <p class="font-note">Font: Space Grotesk (sans)</p>
+          Clear copy blocks paired with subtle uppercase eyebrows for section labels.
+        </div>
+        <div class="type-card">
+          <span>Call-to-actions</span>
+          <p class="font-note">Font: Space Grotesk, 600 weight</p>
+          Buttons use Adirondack Copper backgrounds and pill silhouettes with 24px side padding.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Patterns</h2>
+      <div class="patterns">
+        <div class="pattern">
+          <strong>Panels</strong>
+          Cards sit on translucent Ink blocks (60% opacity) with 18px radius and 1px mist borders.
+        </div>
+        <div class="pattern">
+          <strong>Eyebrow labels</strong>
+          Uppercase text, 0.15em tracking, #F0C99D color, used above primary headings.
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
